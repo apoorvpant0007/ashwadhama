@@ -25,7 +25,7 @@ flowchart TB
 
 ### Browser app
 
-[The single HTML file](../index.html) contains the view templates, event handlers, model evaluator and styles. Hash routing lets users move between `#dashboard`, `#family`, `#insights` and `#screenings`. The browser renders the family connectors in SVG. CSS keyframes and counters respect the system's reduced-motion preference.
+[The single HTML file](../index.html) contains the view templates, event handlers, model evaluator and styles. Hash routing lets users move between Dashboard (`#dashboard`), Family Tree (`#family`), Patterns (`#insights`), Screenings (`#screenings`) and Doctor Summary (`#summary`). The browser renders the family connectors in SVG. CSS keyframes and counters respect the system's reduced-motion preference.
 
 A workspace holds people, their condition records and reminders. The demo starts with fictional records. New browser accounts have separate storage keys. The app reads session state from `sessionStorage` and can remember a session locally. When browser storage is unavailable, the in-memory fallback lasts only for the current page.
 

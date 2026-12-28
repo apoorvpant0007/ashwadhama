@@ -10,9 +10,10 @@ Use fictional records in a new browser profile and a disposable local database. 
 | --- | --- |
 | Open `index.html` and select **Try Demo Account** | Aarav Sharma's dashboard appears with family totals and reminders. |
 | Select a relative in **Family Tree** and edit an onset age | The detail view reflects the edit. Reloading keeps the edit when browser storage is available. |
-| Open **Health Insights** and choose a repeated condition | The review shows the underlying family evidence and a question or a reason for withholding one. |
+| Open **Patterns** and choose a repeated condition | The review shows the underlying family evidence and a question or a reason for withholding one. |
 | Export a pending reminder | A `screenings.ics` file is available for calendar import. |
-| Open **Doctor Summary** and choose print | The browser shows the printable brief. Cancel to avoid creating a file. |
+| Select **Copy Summary** in **Doctor Summary** | A toast confirms copying, or a selectable text field appears if clipboard access is unavailable. |
+| Open **Doctor Summary** and choose **Print / Save as PDF** | The browser shows the printable brief. Cancel to avoid creating a file. |
 
 ## API
 

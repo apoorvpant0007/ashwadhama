@@ -6,7 +6,7 @@ This model chooses a discussion prompt about an existing pattern in family recor
 
 ## Try it
 
-Open the companion index.html and choose **Try Demo Account → Health Insights → Model review**. Select a condition to see the relatives, reported ages at onset and a question for your visit. The example below uses the fresh sample dataset. Older saved demo profiles keep their own records.
+Open the companion index.html and choose **Try Demo Account → Patterns → Model review**. Select a condition to see the relatives, reported ages at onset and a question for your visit. The example below uses the fresh sample dataset. Older saved demo profiles keep their own records.
 
 | Sample condition | Reported evidence | Result |
 |---|---|---|

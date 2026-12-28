@@ -4,7 +4,7 @@ Java 21, Spring Boot 3.5, PostgreSQL 16, Flyway, Spring Security, Spring Data JP
 
 ## Trained model
 
-Use **Try Demo Account → Health Insights → Model review** in the included index.html, or call the authenticated **GET /api/analysis/model** on this server. The model is bundled and runs locally without Python, network calls or a provider key. It is separate from the optional LLM below. [Training, evaluation and limitations](ml/MODEL.md) describes the experiment. The JSON export lives in [src/main/resources/ml/history-patterns.json](src/main/resources/ml/history-patterns.json).
+Use **Try Demo Account → Patterns → Model review** in the included index.html, or call the authenticated **GET /api/analysis/model** on this server. The model is bundled and runs locally without Python, network calls or a provider key. It is separate from the optional LLM below. [Training, evaluation and limitations](ml/MODEL.md) describes the experiment. The JSON export lives in [src/main/resources/ml/history-patterns.json](src/main/resources/ml/history-patterns.json).
 
 Model topics describe documentation patterns. They do not determine risk tiers, propose screening schedules, or change family records. The doctor's JSON summary includes modelReview, and up to two suggested questions can appear in the printable brief. A null question means no model suggestion. Manually defined discussion prompts remain available.
 

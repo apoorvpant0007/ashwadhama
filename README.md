@@ -22,9 +22,9 @@ Ashwadhama turns scattered family health notes into a three-generation family tr
 Download and extract the repository, then open [index.html](index.html) in a modern browser. There is no installation or build step. Internet access loads Inter, Tailwind CSS and Lucide.
 
 1. Choose **Try Demo Account** to open Aarav Sharma's sample workspace.
-2. In **Family Tree**, open a relative to see their conditions. An onset age of 48 means the condition began at age 48. Leave the field blank if unknown.
-3. Open **Health Insights → Model review** and compare **Type 2 diabetes** with **Heart disease**. In a fresh demo, the first has a question about the paternal branch. The second has too little model support to suggest a question.
-4. In **Screenings**, track a reminder or download a calendar file. Open **Doctor Summary** from the dashboard to copy the brief, download plain text, or print to PDF.
+2. In **Family Tree**, filter by paternal or maternal side, then open a relative to see their conditions. Choose **Add Relative** to expand the tree. An onset age of 48 means the condition began at age 48. Leave the field blank if unknown.
+3. Open **Patterns → Model review** and compare **Type 2 diabetes** with **Heart disease**. In a fresh demo, the first has a question about the paternal branch. The second has too little model support to suggest a question. Use the copy icon beside a discussion question to save it for your visit.
+4. In **Screenings**, track a reminder or download a calendar file. Open **Doctor Summary** from the navigation or dashboard to copy the brief, download plain text, or print to PDF.
 
 **Where data goes** — The demo saves changes in this browser. The Spring Boot API runs independently with its own users and PostgreSQL database. The two applications share a trained model, and there is no account or health record synchronization between them.
 
