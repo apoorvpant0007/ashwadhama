@@ -104,6 +104,37 @@ The forest was trained with Python's standard library. The highest average class
 
 The external provider requires both `AI_ENABLED=true` and consent in the request. Names, notes, raw condition text and identifiers are excluded. Returned topic IDs must match the local list. An invalid reply or provider failure uses local wording.
 
+## From a recorded condition to a visit brief
+
+In the [fictional example](verification.md#api), Dev, Mira and Jay have a record for the same condition. Their onset ages are 48, 34 and 56. The three relatives cover two generations on the paternal side. The API reports the following evidence in an entry of `modelReview.reviews`.
+
+```json
+{
+  "relatives": 3,
+  "paternal": 3,
+  "maternal": 0,
+  "shared": 0,
+  "generations": 2,
+  "knownOnsets": 3,
+  "earliest": 34,
+  "latest": 56
+}
+```
+
+The onset span is 22 years. The three pairwise gaps are 8, 14 and 22 years, so the median gap is 14. The forest also uses information about the whole mapped family, including relatives without this condition. Adding relatives to the tree can therefore change a model suggestion while leaving these nine evidence fields unchanged.
+
+The [report service](../ashwadhama-backend/src/main/java/health/ashwadhama/report/ReportService.java) combines the results in a single brief.
+
+| JSON field | What it contains |
+| --- | --- |
+| `generatedOn`, `mappedMembers`, `medicalRecords` | Generation date and counts for the current account |
+| `byLineage` | Rows grouped first by branch and then by condition. A row includes the person's name, relation, generation, living status, onset age, severity and condition status. |
+| `analysis` | Recurrence findings, the overall tier and explanatory text |
+| `modelReview` | Model version, condition reviews, evidence and a disclaimer. A withheld question is represented by `null`. |
+| `questions` | Up to two model questions followed by rule-based topics and a general follow-up question. Duplicate wording is removed. |
+
+The [print endpoint](../ashwadhama-backend/src/main/java/health/ashwadhama/report/ReportController.java) renders the brief as downloadable HTML. The browser handles PDF conversion through its print dialog. Both outputs can contain names and health details. They omit the free-text notes and dates of birth.
+
 ## Runtime configuration
 
 | Setting | Meaning |
