@@ -1,0 +1,31 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+*.token
+pg-pass
+# Build products and local databases
+target/
+*.class
+*.jar
+*.zip
+*.log
+*.dump
+*.sql.gz
+pg-data/
+pgdata/
+work/
+__pycache__/
+*.py[cod]
+.venv/
+# Editor files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

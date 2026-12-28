@@ -1,0 +1,39 @@
+spring:
+  application:
+    name: ashwadhama
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/ashwadhama}
+    username: ${DB_USER:ashwadhama}
+    password: ${DB_PASSWORD}
+  flyway:
+    enabled: true
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        jdbc.time_zone: UTC
+  jackson:
+    deserialization:
+      fail-on-unknown-properties: true
+server:
+  port: ${PORT:8080}
+  error:
+    include-message: never
+    include-stacktrace: never
+management:
+  endpoints.web.exposure.include: health
+  endpoint.health.show-details: never
+springdoc:
+  api-docs.enabled: ${DOCS_ENABLED:true}
+  swagger-ui.enabled: ${DOCS_ENABLED:true}
+app:
+  jwt-secret: ${JWT_SECRET}
+  jwt-ttl: ${JWT_TTL:PT30M}
+  cors-origin: ${CORS_ORIGIN:http://localhost:5173}
+  ai:
+    enabled: ${AI_ENABLED:false}
+    endpoint: ${AI_ENDPOINT:}
+    api-key: ${AI_API_KEY:}
+    model: ${AI_MODEL:}
